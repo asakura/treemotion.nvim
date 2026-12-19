@@ -1,4 +1,4 @@
-*treemotion.txt*       For Neovim >= 0.8.0       Last change: 2026 November 17
+*treemotion.txt*       For Neovim >= 0.8.0       Last change: 2026 December 19
 
 ==============================================================================
 Table of Contents                               *treemotion-table-of-contents*
